@@ -160,6 +160,8 @@ button{font-family:var(--ff-b);}
 .pill.t{background:rgba(14,138,124,.1);border-color:var(--teal);color:var(--teal);}
 
 /* Certs */
+.cert-link{margin-left:.45rem;font-size:.68rem;font-family:var(--ff-m);color:var(--teal);text-decoration:underline;white-space:nowrap;}
+.cert-more summary{cursor:pointer;font-size:.75rem;color:var(--teal);margin:.3rem 0 .5rem;}
 .cert-item{display:flex;align-items:flex-start;gap:.6rem;padding:.6rem .8rem;background:var(--card);border-radius:7px;box-shadow:var(--shadow);border:1px solid var(--border);margin-bottom:.5rem;font-size:.78rem;line-height:1.45;}
 .cdot{width:7px;height:7px;min-width:7px;border-radius:50%;background:var(--teal);margin-top:.3rem;}
 
@@ -554,19 +556,30 @@ footer{text-align:center;padding:1.8rem 1rem;font-size:.75rem;color:var(--mid);b
       <!-- Certifications -->
       <div class="side-card sidebar-full" id="certifications">
         <div class="sc-title">Certifications &amp; Training</div>
-        <div class="cert-item"><div class="cdot"></div><span>Certified QHSE Internal Auditor — Bureau Veritas (Aug 2026)</span></div>
-        <div class="cert-item"><div class="cdot"></div><span>CC Cybersecurity — ISC² (self-study, Aug 2023)</span></div>
+        <div class="cert-item"><div class="cdot"></div><span>Certified QHSE Internal Auditor — Bureau Veritas (Aug 2026) <a class="cert-link" href="certs/qhse-internal-auditor-2024.pdf" target="_blank" rel="noopener">2024 cert</a> <a class="cert-link" href="certs/qhse-iso-auditor-2021.pdf" target="_blank" rel="noopener">2021 cert</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>CC Cybersecurity — ISC² (self-study, Aug 2023) <a class="cert-link" href="certs/isc2-cc-2023.pdf" target="_blank" rel="noopener">View</a></span></div>
         <div class="cert-item"><div class="cdot"></div><span>NSE4 Network Security Professional — Fortinet (self-study, Jan 2022)</span></div>
-        <div class="cert-item"><div class="cdot"></div><span>PMP — Project Management Professional — PortoLearn Academy (Oct 2020)</span></div>
-        <div class="cert-item"><div class="cdot"></div><span>Digital Transformation Diploma — WELLGROW (Oct 2022)</span></div>
-        <div class="cert-item"><div class="cdot"></div><span>CCNA v7: Enterprise Networking, Security &amp; Automation — Cisco Networking Academy (Apr 2022)</span></div>
-        <div class="cert-item"><div class="cdot"></div><span>Cyber Ops Associate — Cisco Networking Academy (Apr 2022)</span></div>
+        <div class="cert-item"><div class="cdot"></div><span>PMP — Project Management Professional — PortoLearn Academy (Oct 2020) <a class="cert-link" href="certs/pmp-exam-prep-portolearn-2020.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>Digital Transformation Diploma — WELLGROW (Oct 2022) <a class="cert-link" href="certs/digital-transformation-wellgrow-2022.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>CCNA v7: Enterprise Networking, Security &amp; Automation — Cisco Networking Academy (Apr 2022) <a class="cert-link" href="certs/ccnav7-enterprise-networking.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>Cyber Ops Associate — Cisco Networking Academy (Apr 2022) <a class="cert-link" href="certs/cisco-cyberops-associate.pdf" target="_blank" rel="noopener">View</a></span></div>
         <div class="cert-item"><div class="cdot"></div><span>ITIL Foundation — EGYBYTE Academy (Oct 2023)</span></div>
-        <div class="cert-item"><div class="cdot"></div><span>MCITP &amp; TOT — National Education Network (2010)</span></div>
-        <div class="cert-item"><div class="cdot"></div><span>Certified Professional Associate VCE (Jan 2014)</span></div>
-        <div class="cert-item"><div class="cdot"></div><span>CISCO IT Essentials — Instructor Version (2010)</span></div>
-        <div class="cert-item"><div class="cdot"></div><span>Certified ICDL Tester &amp; Trainer — UNESCO ID No. 2279 (Jan 2026)</span></div>
+        <div class="cert-item"><div class="cdot"></div><span>MCITP &amp; TOT — National Education Network (2010) <a class="cert-link" href="certs/mcitp-nen-2012.pdf" target="_blank" rel="noopener">MCITP</a> <a class="cert-link" href="certs/itl-train-the-trainers.pdf" target="_blank" rel="noopener">TOT</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>Certified Professional Associate VCE (Jan 2014) <a class="cert-link" href="certs/vce-cia.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>CISCO IT Essentials — Instructor Version (2010) <a class="cert-link" href="certs/cisco-it-essentials.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>Certified ICDL Tester &amp; Trainer — UNESCO ID No. 2279 (Jan 2026) <a class="cert-link" href="certs/icdl.pdf" target="_blank" rel="noopener">View</a></span></div>
         <div class="cert-item"><div class="cdot"></div><span>Certified Facilitator — Cisco Networking Academy (May 2010)</span></div>
+        <details class="cert-more"><summary>More training certificates</summary>
+        <div class="cert-item"><div class="cdot"></div><span>IMS Awareness Training (ISO 9001, 14001, OHSAS 18001) — Jan 2018 <a class="cert-link" href="certs/ims-awareness-2018.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>CCNA v7: Introduction to Networks — Cisco (Apr 2022) <a class="cert-link" href="certs/ccnav7-intro-to-networks.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>CCNA v7: Switching, Routing &amp; Wireless Essentials — Cisco (Apr 2022) <a class="cert-link" href="certs/ccnav7-switching-routing-wireless.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>Network Security — Cisco Networking Academy (Apr 2022) <a class="cert-link" href="certs/cisco-network-security.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>Microsoft Certified Technology Specialist — Windows Server and Vista <a class="cert-link" href="certs/mcts-windows-server.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>Microsoft Official Courses — Windows Server 2008 (2012) <a class="cert-link" href="certs/microsoft-official-courses-2012.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>CISSP Security Professional course — MindLeaders (Jan 2015) <a class="cert-link" href="certs/cissp-course-mindleaders.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>MindLeaders training package — American Chamber of Commerce in Egypt <a class="cert-link" href="certs/mindleaders-package.pdf" target="_blank" rel="noopener">View</a></span></div>
+        <div class="cert-item"><div class="cdot"></div><span>Android Development Track — Udacity / 1 Million Arab Coders (Aug 2019) <a class="cert-link" href="certs/udacity-android-track.pdf" target="_blank" rel="noopener">View</a></span></div>
+        </details>
       </div>
 
       <!-- Awards -->
